@@ -1,0 +1,18 @@
+## API's to reference and review
+* Twitter - https://dev.twitter.com/
+* Rotten Tomatoes - http://developer.rottentomatoes.com/
+* IMDBAPI - http://imdbapi.org/
+* Amazon - https://affiliate-program.amazon.com/gp/advertising/api/detail/main.html
+* Facebook - https://developers.facebook.com/docs/reference/apis/
+* YouTube - https://developers.google.com/apis-explorer/#p/youtube/v3/
+* Reddit - http://www.reddit.com/r/redditdev/ --or-- https://github.com/reddit/reddit/wiki/API
+* Last.fm - http://www.last.fm/api
+* eBay - http://developer.ebay.com/common/api/
+* Google - https://developers.google.com/custom-search/v1/overview
+* Bing - https://apigee.com/console/bing
+* Cheezburger - developer.heezburger.com
+
+## API Making companies
+* Layer7
+* Mashery -
+* Apigee - http://apigee.com

@@ -1,4 +1,4 @@
-## API's to reference and review
+### API's to reference and review
 * Twitter - https://dev.twitter.com/
 * Rotten Tomatoes - http://developer.rottentomatoes.com/
 * IMDBAPI - http://imdbapi.org/
@@ -11,8 +11,11 @@
 * Google - https://developers.google.com/custom-search/v1/overview
 * Bing - https://apigee.com/console/bing
 * Cheezburger - https://developer.cheezburger.com
+* GitHub - http://developer.github.com/v3/
+* Bitbucket - https://confluence.atlassian.com/display/BITBUCKET/Using+the+Bitbucket+REST+APIs 
+* Heroku - https://api-docs.heroku.com/
 
-## API Making companies
+### API Making companies
 * Layer7 - http://www.layer7tech.com/
 * Mashery - http://www.mashery.com/
 * Apigee - http://apigee.com

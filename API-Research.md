@@ -10,7 +10,7 @@
 * eBay - http://developer.ebay.com/common/api/
 * Google - https://developers.google.com/custom-search/v1/overview
 * Bing - https://apigee.com/console/bing
-* Cheezburger - https://developer.heezburger.com
+* Cheezburger - https://developer.cheezburger.com
 
 ## API Making companies
 * Layer7 - http://www.layer7tech.com/

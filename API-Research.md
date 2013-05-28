@@ -19,3 +19,6 @@
 * Layer7 - http://www.layer7tech.com/
 * Mashery - http://www.mashery.com/
 * Apigee - http://apigee.com
+
+### Relevant Reads:
+* http://techcrunch.com/2012/11/11/5-rules-for-api-management/

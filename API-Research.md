@@ -7,10 +7,10 @@
 * YouTube - https://developers.google.com/apis-explorer/#p/youtube/v3/
 * Reddit - http://www.reddit.com/r/redditdev/ --or-- https://github.com/reddit/reddit/wiki/API
 * Last.fm - http://www.last.fm/api
-* eBay - http://developer.ebay.com/common/api/
+* eBay (Apigee) - http://developer.ebay.com/common/api/
 * Google - https://developers.google.com/custom-search/v1/overview
 * Bing - https://apigee.com/console/bing
-* Cheezburger - https://developer.cheezburger.com
+* Cheezburger (Apigee) - https://developer.cheezburger.com
 * GitHub - http://developer.github.com/v3/
 * Bitbucket - https://confluence.atlassian.com/display/BITBUCKET/Using+the+Bitbucket+REST+APIs 
 * Heroku - https://api-docs.heroku.com/

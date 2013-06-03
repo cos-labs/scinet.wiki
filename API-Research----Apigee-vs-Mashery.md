@@ -1,23 +1,3 @@
-Do we want the API to access anything aside from the 'article' collection?
-
-What we want:
-
-(1) Add (post) articles to the DB - Yes
-
-i.e.: 	crowdscholar.com/<collection>/ ???
-	crowdscholar.com/articles/ ???
-
-(2) Obtain (get) articles from the DB - Later?
-i.e.:	crowdscholar.com/<collection>/ -- entire collection
-	crowdscholar.com/articles/
-or --	crowdscholar.com/<collection>/?find({some Mongo query})/
-	crowdscholar.com/articles/?find.({title: Some Article})
-or -- 	crowdscholar.com/<collection>/<objectid>
-	crowdscholar.com/articles/laksjf209a0sfj23lkj
-
-(3) Updated (patch) articles in the DB - For us or internal services later?
-
-
 # apigee format
 
 ## (get) examples

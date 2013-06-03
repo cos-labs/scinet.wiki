@@ -22,3 +22,4 @@
 
 ### Relevant Reads:
 * http://techcrunch.com/2012/11/11/5-rules-for-api-management/
+* http://rest.elkstein.org/2008/02/real-rest-examples.html

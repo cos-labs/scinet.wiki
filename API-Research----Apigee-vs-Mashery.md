@@ -44,7 +44,7 @@
 
 # General RESTFul api design
 * http/https://www.mycompany.com/program/method?Parameters=xx
-* GET {Content-Type: [json|xml]} https://www.api.scholarly.io/v1/articles/
-* GET {Content-Type: [json|xml]} https://www.api.scholarly.io/v1/articles/ID
-* GET {Content-Type: [json|xml]} https://www.api.scholarly.io/v1/articles/?date=2009&title=brains
+* GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/
+* GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/ID
+* GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/?date=2009&title=brains
 * POST https://www.api.scholarly.io/v1/articles/ | {json}

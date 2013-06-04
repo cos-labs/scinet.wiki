@@ -1,29 +1,29 @@
 # Scholarly RESTful API Road Map
 
 ## Goals to be completed BEFORE SciPy 2013 (June23-June29)
-(1) Users able to send POST request to article endpoint with standardized payload -- POST https://www.api.scholarly.io/v1/articles/ | {json}
-(2) Users able to send GET request to article endpoint requesting article by id -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/ID
+* Users able to send POST request to article endpoint with standardized payload -- POST https://www.api.scholarly.io/v1/articles/ | {json} 
+* Users able to send GET request to article endpoint requesting article by id -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/ID
 
 ### Intermediate goals:
-(1) Develop API framework architecture
-(2) Develop Scholarly standard JSON format including CSL format
-(3) Implement API framework
-(4) Hook database into API framework
-(5) Implement validation for post/requests
-(6) Get all of this onto an Amazon instance
+* Develop API framework architecture
+* Develop Scholarly standard JSON format including CSL format
+* Implement API framework
+* Hook database into API framework
+* Implement validation for post/requests
+* Get all of this onto an Amazon instance
 
 ## Goals to be completed AFTER Scipy 2013
-(1) Users able to send GET request to article endpoint requesting all articles -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/
-(2) Users able to send GET request to article endpoint requesting article by query -- https://www.api.scholarly.io/v1/articles/?date=2009&title=brains
-(3) Determine what needs to be indexed
+* Users able to send GET request to article endpoint requesting all articles -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/
+* Users able to send GET request to article endpoint requesting article by query -- https://www.api.scholarly.io/v1/articles/?date=2009&title=brains
+* Determine what needs to be indexed
 
 ## General API Design Notes:
 
 ### Goals
-(1) Provide full coverage of our problem domain
-(2) Indefinitely maintain backwards comparability. Design architecture is key. Also, let's ride the alpha train as long as we feel necessary.
-(3) Adhere to the REST constraints -- http://whatisrest.com/rest_constraints/index
-(4) Use HTTP as our driver
+* Provide full coverage of our problem domain
+* Indefinitely maintain backwards comparability. Design architecture is key. Also, let's ride the alpha train as long as we feel necessary.
+* Adhere to the REST constraints -- http://whatisrest.com/rest_constraints/index
+* Use HTTP as our driver
 
 ### Documentation
 * Documentation should be available both at GitHub as well as from the endpoint

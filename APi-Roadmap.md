@@ -44,3 +44,6 @@
 ### Dealing with large datasets
 * Pagination vs Streaming -- Pagination is better for mobile devices and JSON formatting.
 
+### Authentication
+* When do we need it? 
+* How do we want to do it? API keys vs OAuth.

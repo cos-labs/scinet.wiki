@@ -1,21 +1,27 @@
 # Scholarly RESTful API Road Map
 
-## Goals to be completed BEFORE SciPy 2013 (June23-June29)
+## Short term goals (BEFORE SciPy 2013 (June23-June29))
 * Users able to send POST request to article endpoint with standardized payload -- POST https://www.api.scholarly.io/v1/articles/ | {json} 
-* Users able to send GET request to article endpoint requesting article by id -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/ID
 
 ### Intermediate goals:
-* Develop API framework architecture
+* Develop API framework architecture -- two endpoints /raw (unparsed raw) & /articles (standardized)
 * Develop Scholarly standard JSON format including CSL format
 * Implement API framework
 * Hook database into API framework
 * Implement validation for post/requests
 * Get all of this onto an Amazon instance
 
-## Goals to be completed AFTER Scipy 2013
+## Long term goals
+* Users able to send GET request to article endpoint requesting article by id -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/ID
 * Users able to send GET request to article endpoint requesting all articles -- GET {Accept: [json|xml]} https://www.api.scholarly.io/v1/articles/
 * Users able to send GET request to article endpoint requesting article by query -- https://www.api.scholarly.io/v1/articles/?date=2009&title=brains
 * Determine what needs to be indexed
+
+### Intermediate long term goals:
+* Prep webserver / db to handle retrieval 
+* Implement authentication scheme -- Integrate with OSF?
+* Handle large data sets -- Paging is the most likely candidate.
+* Implement XML and HTML return types. HTML via XSLT?
 
 ## General API Design Notes:
 

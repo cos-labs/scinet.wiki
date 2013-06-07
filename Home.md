@@ -6,7 +6,7 @@ We're presenting at SciPy this year!
 
 1. **Cite Bin** - A web interface for manually entering or pasting citation information and references.
 
-1. **Citelit** - A Chrome extension and bookmarklet which allows users to automatically submit citation meta-data while reading scholarly articles online.
+1. **Citelet** - A Chrome extension and bookmarklet which allows users to automatically submit citation meta-data while reading scholarly articles online.
 
 1. **Scholarly API** - A programmatic tool allowing users to send large amounts of citation data in either parsed or unparsed formats.
 

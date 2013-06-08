@@ -1,10 +1,35 @@
 ## Example calls for the articles endpoint ::
 
 ### (get)
-* In progress.
+
+* Sample GET request written in Python with Requests.
+
+* Note: Presently, get requests only return a HTML response containing endpoint information.
+
+1. Declare the URL.
+
+        >>> url ="http://scholarly.io/api/articles"
+
+1. Declare the mimetype and API version in the header.
+ 
+        >>> headers = {"x-api-version": "alpha"}
+
+1. Post the request and capture the response.
+
+        >>> response = requests.post(url, headers = headers)
+
+1. Successful posts should return a status code of 200 (success):
+
+        >>> print response.status_code
+        >>> 200
+
+1. Unsuccessful posts should return status code of 405 (user submission error):
+
+        >>> print response.status_code
+        >>> 405
 
 ### (post)
-* Here is a sample POST request written in Python with Requests.
+* Sample POST request written in Python with Requests.
 
 1. Declare the URL.
     

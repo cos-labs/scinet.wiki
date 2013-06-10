@@ -42,7 +42,7 @@
 1. Set the payload: Note: Scholarly only accepts a json consisting of a primary citation in Citation Style Language (CSL) format (OPTIONALLY) followed by a list of CSL format referenced citations and (OPTIONALLY) provenance information. The CSL schema can be found here: https://github.com/citation-style-language/schema/blob/master/csl-data.json
 
 		>>> payload = {
-			"primary_citation": { 
+			"citation": { 
 				"id": "item1",
 				"title": "Some article about domokuns.",
 				"author": [
@@ -52,7 +52,7 @@
 				"type": "book"
 			},
 
-			"linked_citations": [
+			"references": [
 				{
 					"id": "item2",
 					"title": "Some older article about some domokuns.",
@@ -86,7 +86,7 @@
 				}
 			],
 
-			"provenance": {
+			"metadata": {
 				"source": "some submitter",
 				"parse_style": "manual / parscite / scraping"
 			}	 

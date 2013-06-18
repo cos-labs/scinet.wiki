@@ -1,3 +1,8 @@
+### Related projects
+
+* http://knowledgeblog.org/greycite
+* http://opencitations.net/
+
 ### Useful links ::
 
 * https://github.com/citation-style-editor/csl-editor/wiki/Visual-Editor

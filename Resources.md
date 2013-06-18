@@ -1,7 +1,7 @@
 ### Related projects
 
-* http://knowledgeblog.org/greycite
 * http://opencitations.net/
+* http://knowledgeblog.org/greycite
 
 ### Useful links ::
 

@@ -1,12 +1,12 @@
-###Resources
-
-###Non-technical tasks
-1. Document code.
-1. Fill up the Wiki
-1. Write a blog post.
-
-###Testing
-1. Need unittests written for javascript util functions, jquery stuff, and Flask stuff.
-
-###UI Enhancements
-1. Ideally a centered, simple, intuitive design.
+###Non-technical
+1. Document code written so far
+1. Populate wiki
+1. Write a blog post about Citebin
+  
+###Unittesting
+1. Create fixtures
+1. Create test runs with fixtures
+  
+###Redesign UI
+1. CSL is HUGE -- how do we manage that into a clean UI?
+   

@@ -3,7 +3,6 @@
     * implement [YUIDoc](yui.github.io/yuidoc) for Javascript files.
     * implement [Sphinx](sphinx-doc.org) in Python files.
 1. Create more use case examples in the wiki
-1. Write a blog post about the API
   
 ###Unittesting
 1. Validators

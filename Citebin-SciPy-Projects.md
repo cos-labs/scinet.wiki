@@ -3,7 +3,6 @@
     * implement [YUIDoc](yui.github.io/yuidoc) for Javascript files.
     * implement [Sphinx](sphinx-doc.org) in Python files.
 1. Populate wiki
-<!--1. Write a blog post about Citebin-->
 1. Document use cases -- typical users, important features, ...
 
 ###Unittesting - Javascript AND Python

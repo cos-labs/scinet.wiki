@@ -1,9 +1,10 @@
-In your github fork, you need to keep your master branch clean, I mean by clean without any changes, like that you can create at any time a branch from your master. Each time, that you want commit a bug or
-a feature, you need to create a branch for it, which will be somehow the copy of your master branch. 
+When working with a repository on your local machine you need to keep your master branch clean. 
 
-When you will do a pull request on a branch, you can continue to work on an another branch and make an another pull request on this other branch. 
+Ideally, every time you want commit a bug or a feature, you should create a branch for it, which will be somehow the copy of your master branch. 
 
-Before create a new branch pull the changes from upstream, your master need to be uptodate.
+This way, when you perform a pull request on a branch, you can continue to work on another branch and make another pull request on that other branch. 
+
+Before create a new branch pull the changes from upstream, your master need to be up to date.
 
 Create the branch on your local machine :
 
@@ -49,3 +50,5 @@ Delete the branch on github :
 *Note:* **':'** tells git to delete the branch.
 
 If you want to change default branch, it's so easy with github, in your fork go into Admin and in the drop-down list default branch choose what you want.
+
+The contents for this brief walkthrough were originally obtained [here](https://github.com/Kunena/Kunena-Forum.wiki.git).

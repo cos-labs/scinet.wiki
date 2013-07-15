@@ -7,46 +7,45 @@ Before create a new branch pull the changes from upstream, your master need to b
 
 Create the branch on your local machine :
 
-<pre>$ git branch <name_of_your_new_branch></pre>  
+    $ git branch <name_of_your_new_branch>  
 
 Push the branch on github :
 
-<pre>$ git push origin <name_of_your_new_branch></pre>  
+    $ git push origin <name_of_your_new_branch>
 
 Switch to your new branch :
 
-<pre>$ git checkout <name_of_your_new_branch></pre>
+    $ git checkout <name_of_your_new_branch>
 
 When you want to commit something in your branch, be sure to be in your branch.
 
 You can see all branches created by using 
 
-<pre>$ git branch </pre>
+    $ git branch
 
 Which will show :
 
-<pre>
-* approval_messages
-  master
-  master_clean
-</pre>
+
+    * approval_messages
+      master
+      master_clean
 
 Add a new remote for you branch :
 
-<pre>$ git remote add <name_of_your_remote> <url></pre>
+    $ git remote add <name_of_your_remote> <url>
 
 Push changes from your commit into your branch :
 
-<pre>$ git push origin <name_of_your_remote></pre>
+    $ git push origin <name_of_your_remote>
 
 Delete a branch on your local filesytem :
 
-<pre>$ git branch -d <name_of_your_new_branch></pre>
+    $ git branch -d <name_of_your_new_branch>
 
 Delete the branch on github :
 
-<pre>$ git push origin :<name_of_your_new_branch></pre>
+    $ git push origin :<name_of_your_new_branch>
 
-The only difference it's the : to say delete.
+*Note:* **':'** tells git to delete the branch.
 
 If you want to change default branch, it's so easy with github, in your fork go into Admin and in the drop-down list default branch choose what you want.

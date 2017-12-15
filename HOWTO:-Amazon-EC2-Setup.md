@@ -31,7 +31,7 @@
 
         curl -O http://downloads.mongodb.org/linux/mongodb-linux-x86_64-2.4.3.tgz
         tar -xzf mongodb-linux-x86_64-2.4.3.tgz
-        cd mongodb-linux-x86_64-2.4.3.tgz/bin
+        cd mongodb-linux-x86_64-2.4.3/bin
         ./mongod --version
 
 
